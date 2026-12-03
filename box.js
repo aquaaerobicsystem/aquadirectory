@@ -1257,14 +1257,14 @@ window.onload = function () {
                 break;
             case "178":
                 console.log("selected");
-                x1 = 605;
+                x1 = 600;
                 y1 = 455;
                 f = "second";
                 img = document.getElementById("second");
                 break;
             case "179":
                 console.log("selected");
-                x1 = 605;
+                x1 = 600;
                 y1 = 473;
                 f = "second";
                 img = document.getElementById("second");
@@ -2033,12 +2033,12 @@ case "400":
     }
     if (f === "first") {
         ctx.fillStyle = grd;
-        ctx.fillRect(x1, y1, 15, 15);
+        ctx.fillRect(x1, y1, 25, 25);
     }
 
     if (f === "second") {
         ctx.fillStyle = grd;
-        ctx.fillRect(x1, y1, 15, 15);
+        ctx.fillRect(x1, y1, 25, 25);
     }
         
     // --- NEW FIRST FLOOR ---
@@ -2088,7 +2088,7 @@ case "400":
     // Standard floors (maintaining original 25x25 logic)
     if (f === "first" || f === "second") { 
         ctx.fillStyle = grd; 
-        ctx.fillRect(x1, y1, 15, 15); 
+        ctx.fillRect(x1, y1, 25, 25); 
     }
 
       if (cubicle === "fieldservice") {
