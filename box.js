@@ -1255,6 +1255,20 @@ window.onload = function () {
                 f = "second";
                 img = document.getElementById("second");
                 break;
+            case "178":
+                console.log("selected");
+                x1 = 595;
+                y1 = 455;
+                f = "second";
+                img = document.getElementById("second");
+                break;
+            case "179":
+                console.log("selected");
+                x1 = 595;
+                y1 = 473;
+                f = "second";
+                img = document.getElementById("second");
+                break;
             case "300":
                 console.log("selected");
                 x1 = 88;
