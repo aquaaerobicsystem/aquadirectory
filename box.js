@@ -1215,14 +1215,14 @@ window.onload = function () {
                 break;
             case "172":
                 console.log("selected");
-                x1 = 570;
+                x1 = 573;
                 y1 = 455;
                 f = "second";
                 img = document.getElementById("second");
                 break;
             case "173":
                 console.log("selected");
-                x1 = 570;
+                x1 = 573;
                 y1 = 473;
                 f = "second";
                 img = document.getElementById("second");
