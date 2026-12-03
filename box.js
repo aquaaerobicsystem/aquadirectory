@@ -2033,12 +2033,12 @@ case "400":
     }
     if (f === "first") {
         ctx.fillStyle = grd;
-        ctx.fillRect(x1, y1, 25, 25);
+        ctx.fillRect(x1, y1, 15, 15);
     }
 
     if (f === "second") {
         ctx.fillStyle = grd;
-        ctx.fillRect(x1, y1, 25, 25);
+        ctx.fillRect(x1, y1, 15, 15);
     }
         
     // --- NEW FIRST FLOOR ---
@@ -2088,7 +2088,7 @@ case "400":
     // Standard floors (maintaining original 25x25 logic)
     if (f === "first" || f === "second") { 
         ctx.fillStyle = grd; 
-        ctx.fillRect(x1, y1, 15, 15); 
+        ctx.fillRect(x1, y1, 25, 25); 
     }
 
       if (cubicle === "fieldservice") {
